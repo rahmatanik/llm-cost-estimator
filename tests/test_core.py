@@ -1,7 +1,10 @@
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from llm_cost import Pricing, UsageRow, estimate, load_pricing, read_usage
 from llm_cost.cli import main
