@@ -1,0 +1,7 @@
+{
+  "_note": "EXAMPLE VALUES ONLY - replace with your provider's current prices (USD per 1M tokens).",
+  "models": {
+    "example-small": { "input": 0.15, "output": 0.60 },
+    "example-large": { "input": 3.00, "output": 15.00 }
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cost-estimator"
+version = "1.0.0"
+description = "Estimate LLM API spend from usage logs (CSV/JSONL) using your own price table — by model and by day, no network calls."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahmat Ullah" }]
+keywords = ["llm", "openai", "anthropic", "cost", "tokens", "finops"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/rahmatanik/llm-cost-estimator"
+
+[project.scripts]
+llm-cost = "llm_cost.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
